@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DentalClinic</string>
+    <string name="clinic_name">DentaCare Clinic</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_appointments">Appointments</string>
+    <string name="nav_doctors">Doctors</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="good_morning">Good Morning,</string>
+    <string name="patient_name">Alex Johnson 👋</string>
+    <string name="home_subtitle">How are you feeling today?</string>
+    <string name="next_appointment">Next Appointment</string>
+    <string name="view_all">View All</string>
+    <string name="our_doctors">Our Doctors</string>
+    <string name="quick_services">Quick Services</string>
+    <string name="your_stats">Your Stats</string>
+
+    <!-- Appointments -->
+    <string name="appointments_title">My Appointments</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="past">Past</string>
+    <string name="no_appointments">No appointments yet</string>
+
+    <!-- Doctors -->
+    <string name="doctors_title">Our Specialists</string>
+    <string name="book_now">Book Now</string>
+    <string name="experience_years">years exp.</string>
+
+    <!-- Services -->
+    <string name="services_title">Our Services</string>
+    <string name="learn_more">Learn More</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="personal_info">Personal Info</string>
+    <string name="medical_history">Medical History</string>
+    <string name="notifications">Notifications</string>
+    <string name="privacy_security">Privacy &amp; Security</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="logout">Log Out</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_home" />
+
+    <item
+        android:id="@+id/appointmentsFragment"
+        android:icon="@drawable/ic_nav_calendar"
+        android:title="@string/nav_appointments" />
+
+    <item
+        android:id="@+id/doctorsFragment"
+        android:icon="@drawable/ic_nav_doctors"
+        android:title="@string/nav_doctors" />
+
+    <item
+        android:id="@+id/servicesFragment"
+        android:icon="@drawable/ic_nav_services"
+        android:title="@string/nav_services" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/nav_profile" />
+
+</menu>
